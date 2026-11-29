@@ -1,6 +1,19 @@
 {
   "partidas": [
     {
+      "data": "2026-11-29T11:43:45+00:00",
+      "adversario": "soheilsaljo",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 1026,
+      "link": "https://www.chess.com/game/live/188288129894",
+      "eco": "C42",
+      "pontos": 1.0,
+      "end_time": 1795952625
+    },
+    {
       "data": "2026-11-28T05:50:50+00:00",
       "adversario": "noelmathew123",
       "cor": "Brancas",
@@ -49477,97 +49490,6 @@
       "eco": "B00",
       "pontos": 0.0,
       "end_time": 1764451999
-    },
-    {
-      "data": "2025-11-28T22:07:16+00:00",
-      "adversario": "GHGAMES87",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "600",
-      "rating": 469,
-      "link": "https://www.chess.com/game/live/146080449170",
-      "eco": "D02",
-      "pontos": 1.0,
-      "end_time": 1764367636
-    },
-    {
-      "data": "2025-11-28T21:52:25+00:00",
-      "adversario": "andrzejtylka",
-      "cor": "Brancas",
-      "resultado": "resigned",
-      "rated": true,
-      "timeControl": "600",
-      "rating": 461,
-      "link": "https://www.chess.com/game/live/146080176624",
-      "eco": "C47",
-      "pontos": 0.0,
-      "end_time": 1764366745
-    },
-    {
-      "data": "2025-11-28T20:45:05+00:00",
-      "adversario": "muslimaon",
-      "cor": "Brancas",
-      "resultado": "checkmated",
-      "rated": true,
-      "timeControl": "600",
-      "rating": 469,
-      "link": "https://www.chess.com/game/live/146078126234",
-      "eco": "B01",
-      "pontos": 0.0,
-      "end_time": 1764362705
-    },
-    {
-      "data": "2025-11-28T20:30:24+00:00",
-      "adversario": "mishaonlir",
-      "cor": "Pretas",
-      "resultado": "checkmated",
-      "rated": true,
-      "timeControl": "600",
-      "rating": 477,
-      "link": "https://www.chess.com/game/live/146077858328",
-      "eco": "C45",
-      "pontos": 0.0,
-      "end_time": 1764361824
-    },
-    {
-      "data": "2025-11-28T20:07:41+00:00",
-      "adversario": "Harryvash",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "600",
-      "rating": 485,
-      "link": "https://www.chess.com/game/live/146077357844",
-      "eco": "C23",
-      "pontos": 1.0,
-      "end_time": 1764360461
-    },
-    {
-      "data": "2025-11-28T19:48:56+00:00",
-      "adversario": "hgd30",
-      "cor": "Brancas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "600",
-      "rating": 477,
-      "link": "https://www.chess.com/game/live/146076374934",
-      "eco": "C00",
-      "pontos": 1.0,
-      "end_time": 1764359336
-    },
-    {
-      "data": "2025-11-28T14:41:55+00:00",
-      "adversario": "Hospo30",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "600",
-      "rating": 469,
-      "link": "https://www.chess.com/game/live/146065897986",
-      "eco": "D00",
-      "pontos": 1.0,
-      "end_time": 1764340915
     }
   ]
 }
