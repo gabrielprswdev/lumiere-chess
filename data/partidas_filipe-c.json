@@ -1,6 +1,19 @@
 {
   "partidas": [
     {
+      "data": "2026-12-01T01:06:14+00:00",
+      "adversario": "Aboud181",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 961,
+      "link": "https://www.chess.com/game/live/188415861816",
+      "eco": "B06",
+      "pontos": 1.0,
+      "end_time": 1796087174
+    },
+    {
       "data": "2026-12-01T00:50:47+00:00",
       "adversario": "ahmadjon0",
       "cor": "Brancas",
