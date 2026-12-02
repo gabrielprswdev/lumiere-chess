@@ -1,6 +1,45 @@
 {
   "partidas": [
     {
+      "data": "2026-12-02T12:00:01+00:00",
+      "adversario": "kyotaka-ayanokoji345",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "180",
+      "rating": 1324,
+      "link": "https://www.chess.com/game/live/188528555850",
+      "eco": "A01",
+      "pontos": 1.0,
+      "end_time": 1796212801
+    },
+    {
+      "data": "2026-12-02T11:54:24+00:00",
+      "adversario": "derickque",
+      "cor": "Brancas",
+      "resultado": "timeout",
+      "rated": true,
+      "timeControl": "180",
+      "rating": 1316,
+      "link": "https://www.chess.com/game/live/188528087022",
+      "eco": "B10",
+      "pontos": 0.0,
+      "end_time": 1796212464
+    },
+    {
+      "data": "2026-12-02T11:47:35+00:00",
+      "adversario": "anguss83",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "180",
+      "rating": 1324,
+      "link": "https://www.chess.com/game/live/188527847866",
+      "eco": "C50",
+      "pontos": 1.0,
+      "end_time": 1796212055
+    },
+    {
       "data": "2026-12-01T15:59:12+00:00",
       "adversario": "cha2e",
       "cor": "Brancas",

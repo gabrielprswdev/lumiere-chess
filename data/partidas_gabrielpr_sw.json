@@ -1,6 +1,19 @@
 {
   "partidas": [
     {
+      "data": "2026-12-02T00:24:09+00:00",
+      "adversario": "stiven_xadrez_official",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": false,
+      "timeControl": "1/86400",
+      "rating": 1066,
+      "link": "https://www.chess.com/game/daily/1077730724",
+      "eco": "C28",
+      "pontos": 1.0,
+      "end_time": 1796171049
+    },
+    {
       "data": "2026-12-01T13:14:32+00:00",
       "adversario": "be-love",
       "cor": "Pretas",
@@ -113892,19 +113905,6 @@
       "eco": "D00",
       "pontos": 1.0,
       "end_time": 1764661371
-    },
-    {
-      "data": "2025-12-01T12:44:52+00:00",
-      "adversario": "BISWAJIT-MONDAL",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "180",
-      "rating": 1533,
-      "link": "https://www.chess.com/game/live/146179450196",
-      "eco": "A00",
-      "pontos": 1.0,
-      "end_time": 1764593092
     }
   ]
 }
