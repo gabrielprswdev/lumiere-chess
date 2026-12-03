@@ -1,6 +1,71 @@
 {
   "partidas": [
     {
+      "data": "2026-12-03T16:18:47+00:00",
+      "adversario": "MikeEliminator",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "1/86400",
+      "rating": 1129,
+      "link": "https://www.chess.com/game/daily/1072006656",
+      "eco": "C34",
+      "pontos": 1.0,
+      "end_time": 1796314727
+    },
+    {
+      "data": "2026-12-03T16:18:45+00:00",
+      "adversario": "Marek180174",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": false,
+      "timeControl": "1/86400",
+      "rating": 1110,
+      "link": "https://www.chess.com/game/daily/1076363862",
+      "eco": "C42",
+      "pontos": 1.0,
+      "end_time": 1796314725
+    },
+    {
+      "data": "2026-12-03T16:00:14+00:00",
+      "adversario": "thegreistook",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "1/86400",
+      "rating": 1110,
+      "link": "https://www.chess.com/game/daily/1079377878",
+      "eco": "C47",
+      "pontos": 1.0,
+      "end_time": 1796313614
+    },
+    {
+      "data": "2026-12-03T00:58:50+00:00",
+      "adversario": "stiven_xadrez_official",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": false,
+      "timeControl": "1800",
+      "rating": 2020,
+      "link": "https://www.chess.com/game/live/188580714020",
+      "eco": "C28",
+      "pontos": 1.0,
+      "end_time": 1796259530
+    },
+    {
+      "data": "2026-12-02T18:50:56+00:00",
+      "adversario": "dgr8akki",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "1/86400",
+      "rating": 1085,
+      "link": "https://www.chess.com/game/daily/1074268228",
+      "eco": "B00",
+      "pontos": 1.0,
+      "end_time": 1796237456
+    },
+    {
       "data": "2026-12-02T00:24:09+00:00",
       "adversario": "stiven_xadrez_official",
       "cor": "Pretas",
@@ -113827,84 +113892,6 @@
       "eco": "C50",
       "pontos": 1.0,
       "end_time": 1764751041
-    },
-    {
-      "data": "2025-12-02T16:43:22+00:00",
-      "adversario": "RedGnu",
-      "cor": "Brancas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1000,
-      "link": "https://www.chess.com/game/daily/897327195",
-      "eco": "C41",
-      "pontos": 1.0,
-      "end_time": 1764693802
-    },
-    {
-      "data": "2025-12-02T16:07:30+00:00",
-      "adversario": "RandomCMGuy",
-      "cor": "Brancas",
-      "resultado": "win",
-      "rated": false,
-      "timeControl": "180+2",
-      "rating": 1533,
-      "link": "https://www.chess.com/game/live/146227263456",
-      "eco": "C01",
-      "pontos": 1.0,
-      "end_time": 1764691650
-    },
-    {
-      "data": "2025-12-02T15:39:27+00:00",
-      "adversario": "Tz_the_destined_one",
-      "cor": "Brancas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 991,
-      "link": "https://www.chess.com/game/daily/897381237",
-      "eco": "C42",
-      "pontos": 1.0,
-      "end_time": 1764689967
-    },
-    {
-      "data": "2025-12-02T12:12:01+00:00",
-      "adversario": "micarm",
-      "cor": "Brancas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 988,
-      "link": "https://www.chess.com/game/daily/897321483",
-      "eco": "C40",
-      "pontos": 1.0,
-      "end_time": 1764677521
-    },
-    {
-      "data": "2025-12-02T11:52:07+00:00",
-      "adversario": "AlexandraKurb",
-      "cor": "Brancas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 980,
-      "link": "https://www.chess.com/game/daily/896145101",
-      "eco": "B06",
-      "pontos": 1.0,
-      "end_time": 1764676327
-    },
-    {
-      "data": "2025-12-02T07:42:51+00:00",
-      "adversario": "GiangTT",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 967,
-      "link": "https://www.chess.com/game/daily/892841937",
-      "eco": "D00",
-      "pontos": 1.0,
-      "end_time": 1764661371
     }
   ]
 }
