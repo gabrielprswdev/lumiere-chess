@@ -1,6 +1,32 @@
 {
   "partidas": [
     {
+      "data": "2026-12-05T16:27:50+00:00",
+      "adversario": "Deepjyoti1210",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "1/86400",
+      "rating": 1144,
+      "link": "https://www.chess.com/game/daily/1079650554",
+      "eco": "C21",
+      "pontos": 1.0,
+      "end_time": 1796488070
+    },
+    {
+      "data": "2026-12-05T12:07:39+00:00",
+      "adversario": "EricDoggieDawg",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "1/86400",
+      "rating": 1132,
+      "link": "https://www.chess.com/game/daily/1079377608",
+      "eco": "C59",
+      "pontos": 1.0,
+      "end_time": 1796472459
+    },
+    {
       "data": "2026-12-04T21:23:34+00:00",
       "adversario": "Auralaglace",
       "cor": "Pretas",
