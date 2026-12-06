@@ -1,6 +1,19 @@
 {
   "partidas": [
     {
+      "data": "2026-12-05T23:42:41+00:00",
+      "adversario": "dgr8akki",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "1/86400",
+      "rating": 1155,
+      "link": "https://www.chess.com/game/daily/1079774294",
+      "eco": "A06",
+      "pontos": 1.0,
+      "end_time": 1796514161
+    },
+    {
       "data": "2026-12-05T16:27:50+00:00",
       "adversario": "Deepjyoti1210",
       "cor": "Pretas",
@@ -113424,136 +113437,6 @@
       "eco": "B33",
       "pontos": 1.0,
       "end_time": 1765026997
-    },
-    {
-      "data": "2025-12-05T22:01:15+00:00",
-      "adversario": "Freddo88888",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1078,
-      "link": "https://www.chess.com/game/daily/897740141",
-      "eco": "C21",
-      "pontos": 1.0,
-      "end_time": 1764972075
-    },
-    {
-      "data": "2025-12-05T18:02:10+00:00",
-      "adversario": "samja-lemto",
-      "cor": "Brancas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1076,
-      "link": "https://www.chess.com/game/daily/897754721",
-      "eco": "C41",
-      "pontos": 1.0,
-      "end_time": 1764957730
-    },
-    {
-      "data": "2025-12-05T16:57:05+00:00",
-      "adversario": "KaleemShahzad",
-      "cor": "Brancas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "180",
-      "rating": 1556,
-      "link": "https://www.chess.com/game/live/146349965230",
-      "eco": "B38",
-      "pontos": 1.0,
-      "end_time": 1764953825
-    },
-    {
-      "data": "2025-12-05T16:47:14+00:00",
-      "adversario": "immonowar",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "180",
-      "rating": 1548,
-      "link": "https://www.chess.com/game/live/146349551388",
-      "eco": "C20",
-      "pontos": 1.0,
-      "end_time": 1764953234
-    },
-    {
-      "data": "2025-12-05T16:33:56+00:00",
-      "adversario": "Dany_13_12",
-      "cor": "Brancas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1073,
-      "link": "https://www.chess.com/game/daily/897827869",
-      "eco": "B01",
-      "pontos": 1.0,
-      "end_time": 1764952436
-    },
-    {
-      "data": "2025-12-05T15:13:06+00:00",
-      "adversario": "Abdul0Salam",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "600",
-      "rating": 1769,
-      "link": "https://www.chess.com/game/live/146345650424",
-      "eco": "C23",
-      "pontos": 1.0,
-      "end_time": 1764947586
-    },
-    {
-      "data": "2025-12-05T15:00:07+00:00",
-      "adversario": "Chexprixx",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "600",
-      "rating": 1761,
-      "link": "https://www.chess.com/game/live/146345554474",
-      "eco": "C47",
-      "pontos": 1.0,
-      "end_time": 1764946807
-    },
-    {
-      "data": "2025-12-05T14:57:32+00:00",
-      "adversario": "torpedoju",
-      "cor": "Brancas",
-      "resultado": "resigned",
-      "rated": true,
-      "timeControl": "600",
-      "rating": 1754,
-      "link": "https://www.chess.com/game/live/146345473832",
-      "eco": "C01",
-      "pontos": 0.0,
-      "end_time": 1764946652
-    },
-    {
-      "data": "2025-12-05T14:24:59+00:00",
-      "adversario": "Lath-S",
-      "cor": "Brancas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "600",
-      "rating": 1762,
-      "link": "https://www.chess.com/game/live/146344034164",
-      "eco": "B01",
-      "pontos": 1.0,
-      "end_time": 1764944699
-    },
-    {
-      "data": "2025-12-05T06:59:27+00:00",
-      "adversario": "lined2-0",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1072,
-      "link": "https://www.chess.com/game/daily/897780255",
-      "eco": "C20",
-      "pontos": 1.0,
-      "end_time": 1764917967
     }
   ]
 }
