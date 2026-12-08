@@ -1,6 +1,19 @@
 {
   "partidas": [
     {
+      "data": "2026-12-08T17:29:36+00:00",
+      "adversario": "ketchumtodd",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "1/86400",
+      "rating": 1185,
+      "link": "https://www.chess.com/game/daily/1079650312",
+      "eco": "B13",
+      "pontos": 1.0,
+      "end_time": 1796750976
+    },
+    {
       "data": "2026-12-07T23:56:08+00:00",
       "adversario": "ThiagoChessz",
       "cor": "Pretas",
