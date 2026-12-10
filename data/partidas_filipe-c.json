@@ -1,6 +1,123 @@
 {
   "partidas": [
     {
+      "data": "2026-12-09T23:53:16+00:00",
+      "adversario": "Wjcarroll93",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "300",
+      "rating": 693,
+      "link": "https://www.chess.com/game/live/189186661824",
+      "eco": "C55",
+      "pontos": 1.0,
+      "end_time": 1796860396
+    },
+    {
+      "data": "2026-12-09T23:45:10+00:00",
+      "adversario": "kcjm101",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "300",
+      "rating": 685,
+      "link": "https://www.chess.com/game/live/189186339366",
+      "eco": "A00",
+      "pontos": 1.0,
+      "end_time": 1796859910
+    },
+    {
+      "data": "2026-12-09T23:39:32+00:00",
+      "adversario": "jurv72",
+      "cor": "Brancas",
+      "resultado": "checkmated",
+      "rated": true,
+      "timeControl": "300",
+      "rating": 677,
+      "link": "https://www.chess.com/game/live/189186093582",
+      "eco": "C55",
+      "pontos": 0.0,
+      "end_time": 1796859572
+    },
+    {
+      "data": "2026-12-09T23:33:31+00:00",
+      "adversario": "Lids61",
+      "cor": "Pretas",
+      "resultado": "checkmated",
+      "rated": true,
+      "timeControl": "300",
+      "rating": 685,
+      "link": "https://www.chess.com/game/live/189185623166",
+      "eco": "C50",
+      "pontos": 0.0,
+      "end_time": 1796859211
+    },
+    {
+      "data": "2026-12-09T23:24:20+00:00",
+      "adversario": "WILLESU_11",
+      "cor": "Pretas",
+      "resultado": "timeout",
+      "rated": false,
+      "timeControl": "180",
+      "rating": 693,
+      "link": "https://www.chess.com/game/live/189185278470",
+      "eco": "A30",
+      "pontos": 0.0,
+      "end_time": 1796858660
+    },
+    {
+      "data": "2026-12-09T23:01:44+00:00",
+      "adversario": "aid456",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "300",
+      "rating": 693,
+      "link": "https://www.chess.com/game/live/189184007294",
+      "eco": "A01",
+      "pontos": 1.0,
+      "end_time": 1796857304
+    },
+    {
+      "data": "2026-12-09T22:41:07+00:00",
+      "adversario": "heliorebot",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "300",
+      "rating": 685,
+      "link": "https://www.chess.com/game/live/189182707936",
+      "eco": "C55",
+      "pontos": 1.0,
+      "end_time": 1796856067
+    },
+    {
+      "data": "2026-12-09T22:28:21+00:00",
+      "adversario": "FatShady99",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "300",
+      "rating": 676,
+      "link": "https://www.chess.com/game/live/189182235820",
+      "eco": "D00",
+      "pontos": 1.0,
+      "end_time": 1796855301
+    },
+    {
+      "data": "2026-12-09T22:21:37+00:00",
+      "adversario": "negodarkside",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": false,
+      "timeControl": "600",
+      "rating": 1105,
+      "link": "https://www.chess.com/game/live/189181125508",
+      "eco": "C50",
+      "pontos": 1.0,
+      "end_time": 1796854897
+    },
+    {
       "data": "2026-12-09T21:55:32+00:00",
       "adversario": "leokikin",
       "cor": "Brancas",
@@ -50751,32 +50868,6 @@
       "eco": "C28",
       "pontos": 1.0,
       "end_time": 1765332166
-    },
-    {
-      "data": "2025-12-09T18:12:07+00:00",
-      "adversario": "Nero445",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "600",
-      "rating": 527,
-      "link": "https://www.chess.com/game/live/146512672704",
-      "eco": "A00",
-      "pontos": 1.0,
-      "end_time": 1765303927
-    },
-    {
-      "data": "2025-12-09T04:00:59+00:00",
-      "adversario": "krushna12345678",
-      "cor": "Brancas",
-      "resultado": "timeout",
-      "rated": true,
-      "timeControl": "600",
-      "rating": 519,
-      "link": "https://www.chess.com/game/live/146487084840",
-      "eco": "D02",
-      "pontos": 0.0,
-      "end_time": 1765252859
     }
   ]
 }
