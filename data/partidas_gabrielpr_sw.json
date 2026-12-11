@@ -1,6 +1,19 @@
 {
   "partidas": [
     {
+      "data": "2026-12-10T17:30:06+00:00",
+      "adversario": "Anayet_Hossain",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "1/86400",
+      "rating": 1212,
+      "link": "https://www.chess.com/game/daily/1081102976",
+      "eco": "D00",
+      "pontos": 1.0,
+      "end_time": 1796923806
+    },
+    {
       "data": "2026-12-10T01:05:00+00:00",
       "adversario": "carloschess76",
       "cor": "Brancas",
@@ -111994,110 +112007,6 @@
       "eco": "C42",
       "pontos": 1.0,
       "end_time": 1765465478
-    },
-    {
-      "data": "2025-12-10T16:55:28+00:00",
-      "adversario": "lenoob9787",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1105,
-      "link": "https://www.chess.com/game/daily/897727343",
-      "eco": "A00",
-      "pontos": 1.0,
-      "end_time": 1765385728
-    },
-    {
-      "data": "2025-12-10T15:54:24+00:00",
-      "adversario": "San2387",
-      "cor": "Pretas",
-      "resultado": "resigned",
-      "rated": true,
-      "timeControl": "600",
-      "rating": 1745,
-      "link": "https://www.chess.com/game/live/146549076294",
-      "eco": "C47",
-      "pontos": 0.0,
-      "end_time": 1765382064
-    },
-    {
-      "data": "2025-12-10T15:51:11+00:00",
-      "adversario": "Neo_Srb",
-      "cor": "Pretas",
-      "resultado": "resigned",
-      "rated": true,
-      "timeControl": "600",
-      "rating": 1754,
-      "link": "https://www.chess.com/game/live/146548506320",
-      "eco": "C42",
-      "pontos": 0.0,
-      "end_time": 1765381871
-    },
-    {
-      "data": "2025-12-10T15:35:25+00:00",
-      "adversario": "jonnez",
-      "cor": "Pretas",
-      "resultado": "repetition",
-      "rated": true,
-      "timeControl": "600",
-      "rating": 1761,
-      "link": "https://www.chess.com/game/live/146548292152",
-      "eco": "C47",
-      "pontos": 0.5,
-      "end_time": 1765380925
-    },
-    {
-      "data": "2025-12-10T15:30:55+00:00",
-      "adversario": "KagiriGraham",
-      "cor": "Brancas",
-      "resultado": "resigned",
-      "rated": true,
-      "timeControl": "600",
-      "rating": 1761,
-      "link": "https://www.chess.com/game/live/146547937674",
-      "eco": "C01",
-      "pontos": 0.0,
-      "end_time": 1765380655
-    },
-    {
-      "data": "2025-12-10T14:32:14+00:00",
-      "adversario": "ConchoKocuu",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1105,
-      "link": "https://www.chess.com/game/daily/897773313",
-      "eco": "A05",
-      "pontos": 1.0,
-      "end_time": 1765377134
-    },
-    {
-      "data": "2025-12-10T12:18:37+00:00",
-      "adversario": "Tucarslen_7",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1105,
-      "link": "https://www.chess.com/game/daily/897385567",
-      "eco": "C20",
-      "pontos": 1.0,
-      "end_time": 1765369117
-    },
-    {
-      "data": "2025-12-10T07:58:15+00:00",
-      "adversario": "Anhhena",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1105,
-      "link": "https://www.chess.com/game/daily/897380991",
-      "eco": "C20",
-      "pontos": 1.0,
-      "end_time": 1765353495
     }
   ]
 }
