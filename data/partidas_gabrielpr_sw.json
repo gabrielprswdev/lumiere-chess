@@ -1,6 +1,45 @@
 {
   "partidas": [
     {
+      "data": "2026-12-11T17:32:49+00:00",
+      "adversario": "Crosko42",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "1/86400",
+      "rating": 1220,
+      "link": "https://www.chess.com/game/daily/1085956150",
+      "eco": "B07",
+      "pontos": 1.0,
+      "end_time": 1797010369
+    },
+    {
+      "data": "2026-12-11T16:03:47+00:00",
+      "adversario": "MohmmadAlrwajeeh",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "1/86400",
+      "rating": 1220,
+      "link": "https://www.chess.com/game/daily/1085955504",
+      "eco": "C40",
+      "pontos": 1.0,
+      "end_time": 1797005027
+    },
+    {
+      "data": "2026-12-11T15:34:29+00:00",
+      "adversario": "Zeeshan1970",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "1/86400",
+      "rating": 1220,
+      "link": "https://www.chess.com/game/daily/1080747868",
+      "eco": "C53",
+      "pontos": 1.0,
+      "end_time": 1797003269
+    },
+    {
       "data": "2026-12-10T17:30:06+00:00",
       "adversario": "Anayet_Hossain",
       "cor": "Pretas",
