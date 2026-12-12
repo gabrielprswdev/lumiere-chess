@@ -1,6 +1,71 @@
 {
   "partidas": [
     {
+      "data": "2026-12-11T23:51:15+00:00",
+      "adversario": "Vortexksi",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": false,
+      "timeControl": "300",
+      "rating": 1924,
+      "link": "https://www.chess.com/game/live/189378972884",
+      "eco": "B13",
+      "pontos": 1.0,
+      "end_time": 1797033075
+    },
+    {
+      "data": "2026-12-11T23:42:37+00:00",
+      "adversario": "Romeiro60",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": false,
+      "timeControl": "300",
+      "rating": 1924,
+      "link": "https://www.chess.com/game/live/189378474394",
+      "eco": "C42",
+      "pontos": 1.0,
+      "end_time": 1797032557
+    },
+    {
+      "data": "2026-12-11T23:29:51+00:00",
+      "adversario": "CARLITOxxt",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": false,
+      "timeControl": "300",
+      "rating": 1924,
+      "link": "https://www.chess.com/game/live/189377924388",
+      "eco": "B32",
+      "pontos": 1.0,
+      "end_time": 1797031791
+    },
+    {
+      "data": "2026-12-11T23:21:05+00:00",
+      "adversario": "Kipena",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": false,
+      "timeControl": "300",
+      "rating": 1924,
+      "link": "https://www.chess.com/game/live/189377420732",
+      "eco": "A05",
+      "pontos": 1.0,
+      "end_time": 1797031265
+    },
+    {
+      "data": "2026-12-11T23:14:17+00:00",
+      "adversario": "Oswaldo-Cruz",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": false,
+      "timeControl": "300",
+      "rating": 1924,
+      "link": "https://www.chess.com/game/live/189376986802",
+      "eco": "B84",
+      "pontos": 1.0,
+      "end_time": 1797030857
+    },
+    {
       "data": "2026-12-11T17:32:49+00:00",
       "adversario": "Crosko42",
       "cor": "Brancas",
@@ -112007,45 +112072,6 @@
       "eco": "A20",
       "pontos": 1.0,
       "end_time": 1765518247
-    },
-    {
-      "data": "2025-12-11T18:31:17+00:00",
-      "adversario": "shutsu",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1111,
-      "link": "https://www.chess.com/game/daily/897773359",
-      "eco": "C24",
-      "pontos": 1.0,
-      "end_time": 1765477877
-    },
-    {
-      "data": "2025-12-11T16:55:41+00:00",
-      "adversario": "black5679",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "180",
-      "rating": 1721,
-      "link": "https://www.chess.com/game/live/146592445076",
-      "eco": "C25",
-      "pontos": 1.0,
-      "end_time": 1765472141
-    },
-    {
-      "data": "2025-12-11T15:04:38+00:00",
-      "adversario": "ChessViking14",
-      "cor": "Brancas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "180",
-      "rating": 1713,
-      "link": "https://www.chess.com/game/live/146588269720",
-      "eco": "C42",
-      "pontos": 1.0,
-      "end_time": 1765465478
     }
   ]
 }
