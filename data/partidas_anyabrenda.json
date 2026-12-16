@@ -1,6 +1,32 @@
 {
   "partidas": [
     {
+      "data": "2026-12-16T22:07:41+00:00",
+      "adversario": "PudinzinhoKkj",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": false,
+      "timeControl": "180",
+      "rating": 1503,
+      "link": "https://www.chess.com/game/live/189872986282",
+      "eco": "B22",
+      "pontos": 1.0,
+      "end_time": 1797458861
+    },
+    {
+      "data": "2026-12-16T16:45:14+00:00",
+      "adversario": "shahbazpd",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "60",
+      "rating": 1283,
+      "link": "https://www.chess.com/game/live/189843564930",
+      "eco": "B06",
+      "pontos": 1.0,
+      "end_time": 1797439514
+    },
+    {
       "data": "2026-12-16T13:47:57+00:00",
       "adversario": "ceelsayah",
       "cor": "Brancas",
