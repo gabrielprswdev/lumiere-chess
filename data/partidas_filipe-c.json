@@ -1,6 +1,45 @@
 {
   "partidas": [
     {
+      "data": "2026-12-17T20:27:29+00:00",
+      "adversario": "Carlos_Foronda",
+      "cor": "Brancas",
+      "resultado": "timeout",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 1129,
+      "link": "https://www.chess.com/game/live/189969067138",
+      "eco": "C50",
+      "pontos": 0.0,
+      "end_time": 1797539249
+    },
+    {
+      "data": "2026-12-17T20:07:19+00:00",
+      "adversario": "WilsonG1982",
+      "cor": "Brancas",
+      "resultado": "resigned",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 1137,
+      "link": "https://www.chess.com/game/live/189967798328",
+      "eco": "B07",
+      "pontos": 0.0,
+      "end_time": 1797538039
+    },
+    {
+      "data": "2026-12-17T19:50:09+00:00",
+      "adversario": "Arabiic",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 1145,
+      "link": "https://www.chess.com/game/live/189966811484",
+      "eco": "A00",
+      "pontos": 1.0,
+      "end_time": 1797537009
+    },
+    {
       "data": "2026-12-17T02:25:42+00:00",
       "adversario": "JTGosnell",
       "cor": "Pretas",
