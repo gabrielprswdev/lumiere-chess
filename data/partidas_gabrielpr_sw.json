@@ -1,6 +1,19 @@
 {
   "partidas": [
     {
+      "data": "2026-12-17T21:59:29+00:00",
+      "adversario": "Filipe-C",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": false,
+      "timeControl": "30",
+      "rating": 1849,
+      "link": "https://www.chess.com/game/live/189977593880",
+      "eco": "B01",
+      "pontos": 1.0,
+      "end_time": 1797544769
+    },
+    {
       "data": "2026-12-17T03:00:53+00:00",
       "adversario": "jcroda94",
       "cor": "Pretas",
@@ -111474,71 +111487,6 @@
       "eco": "C45",
       "pontos": 1.0,
       "end_time": 1766021348
-    },
-    {
-      "data": "2025-12-17T22:03:08+00:00",
-      "adversario": "Toff31",
-      "cor": "Pretas",
-      "resultado": "abandoned",
-      "rated": false,
-      "timeControl": "600",
-      "rating": 1745,
-      "link": "https://www.chess.com/game/live/146849433138",
-      "eco": "C40",
-      "pontos": 0.0,
-      "end_time": 1766008988
-    },
-    {
-      "data": "2025-12-17T10:13:48+00:00",
-      "adversario": "memetkecopet",
-      "cor": "Brancas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1130,
-      "link": "https://www.chess.com/game/daily/903470831",
-      "eco": "C50",
-      "pontos": 1.0,
-      "end_time": 1765966428
-    },
-    {
-      "data": "2025-12-17T09:51:04+00:00",
-      "adversario": "kamodo-tanjiro-01",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1127,
-      "link": "https://www.chess.com/game/daily/897399475",
-      "eco": "C20",
-      "pontos": 1.0,
-      "end_time": 1765965064
-    },
-    {
-      "data": "2025-12-17T09:34:37+00:00",
-      "adversario": "jaquub22",
-      "cor": "Brancas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1126,
-      "link": "https://www.chess.com/game/daily/897773399",
-      "eco": "C40",
-      "pontos": 1.0,
-      "end_time": 1765964077
-    },
-    {
-      "data": "2025-12-17T09:34:13+00:00",
-      "adversario": "jaquub22",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1123,
-      "link": "https://www.chess.com/game/daily/897773129",
-      "eco": "C20",
-      "pontos": 1.0,
-      "end_time": 1765964053
     }
   ]
 }
