@@ -1,6 +1,19 @@
 {
   "partidas": [
     {
+      "data": "2026-12-19T19:38:06+00:00",
+      "adversario": "Arda61616161616",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "1/86400",
+      "rating": 1282,
+      "link": "https://www.chess.com/game/daily/1091073980",
+      "eco": "C53",
+      "pontos": 1.0,
+      "end_time": 1797709086
+    },
+    {
       "data": "2026-12-18T16:54:00+00:00",
       "adversario": "JC-R",
       "cor": "Brancas",
@@ -111409,97 +111422,6 @@
       "eco": "C50",
       "pontos": 0.5,
       "end_time": 1766119912
-    },
-    {
-      "data": "2025-12-18T22:43:34+00:00",
-      "adversario": "mateusdani",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1151,
-      "link": "https://www.chess.com/game/daily/904073963",
-      "eco": "C24",
-      "pontos": 1.0,
-      "end_time": 1766097814
-    },
-    {
-      "data": "2025-12-18T19:27:15+00:00",
-      "adversario": "zippadeezoodah",
-      "cor": "Brancas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1148,
-      "link": "https://www.chess.com/game/daily/903471127",
-      "eco": "B13",
-      "pontos": 1.0,
-      "end_time": 1766086035
-    },
-    {
-      "data": "2025-12-18T19:06:45+00:00",
-      "adversario": "garykasparovnut",
-      "cor": "Brancas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1143,
-      "link": "https://www.chess.com/game/daily/903676303",
-      "eco": "C42",
-      "pontos": 1.0,
-      "end_time": 1766084805
-    },
-    {
-      "data": "2025-12-18T15:19:47+00:00",
-      "adversario": "Davigomesb",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1140,
-      "link": "https://www.chess.com/game/daily/903971511",
-      "eco": "C20",
-      "pontos": 1.0,
-      "end_time": 1766071187
-    },
-    {
-      "data": "2025-12-18T14:57:57+00:00",
-      "adversario": "phong24538",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1140,
-      "link": "https://www.chess.com/game/daily/903965061",
-      "eco": "C47",
-      "pontos": 1.0,
-      "end_time": 1766069877
-    },
-    {
-      "data": "2025-12-18T14:23:22+00:00",
-      "adversario": "etherealyuhdig",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1137,
-      "link": "https://www.chess.com/game/daily/903934617",
-      "eco": "C21",
-      "pontos": 1.0,
-      "end_time": 1766067802
-    },
-    {
-      "data": "2025-12-18T01:29:08+00:00",
-      "adversario": "JxDragon",
-      "cor": "Brancas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1135,
-      "link": "https://www.chess.com/game/daily/897727241",
-      "eco": "C45",
-      "pontos": 1.0,
-      "end_time": 1766021348
     }
   ]
 }
