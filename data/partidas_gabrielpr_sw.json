@@ -1,6 +1,19 @@
 {
   "partidas": [
     {
+      "data": "2026-12-19T23:53:48+00:00",
+      "adversario": "Bahcine88",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "1/86400",
+      "rating": 1291,
+      "link": "https://www.chess.com/game/daily/1091072854",
+      "eco": "C50",
+      "pontos": 1.0,
+      "end_time": 1797724428
+    },
+    {
       "data": "2026-12-19T19:38:06+00:00",
       "adversario": "Arda61616161616",
       "cor": "Brancas",
@@ -111344,84 +111357,6 @@
       "eco": "B01",
       "pontos": 1.0,
       "end_time": 1766189461
-    },
-    {
-      "data": "2025-12-19T17:08:15+00:00",
-      "adversario": "Vilas-Rex",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1147,
-      "link": "https://www.chess.com/game/daily/897732407",
-      "eco": "C42",
-      "pontos": 1.0,
-      "end_time": 1766164095
-    },
-    {
-      "data": "2025-12-19T16:35:58+00:00",
-      "adversario": "Aph1111",
-      "cor": "Brancas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1145,
-      "link": "https://www.chess.com/game/daily/904076801",
-      "eco": "C50",
-      "pontos": 1.0,
-      "end_time": 1766162158
-    },
-    {
-      "data": "2025-12-19T15:49:06+00:00",
-      "adversario": "testalunare",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": false,
-      "timeControl": "180",
-      "rating": 1716,
-      "link": "https://www.chess.com/game/live/146918745980",
-      "eco": "B14",
-      "pontos": 1.0,
-      "end_time": 1766159346
-    },
-    {
-      "data": "2025-12-19T08:07:40+00:00",
-      "adversario": "ClaudioBP",
-      "cor": "Brancas",
-      "resultado": "checkmated",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1137,
-      "link": "https://www.chess.com/game/daily/903467863",
-      "eco": "C53",
-      "pontos": 0.0,
-      "end_time": 1766131660
-    },
-    {
-      "data": "2025-12-19T04:52:28+00:00",
-      "adversario": "Enigmatic_B",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1148,
-      "link": "https://www.chess.com/game/daily/903467959",
-      "eco": "C47",
-      "pontos": 1.0,
-      "end_time": 1766119948
-    },
-    {
-      "data": "2025-12-19T04:51:52+00:00",
-      "adversario": "Enigmatic_B",
-      "cor": "Brancas",
-      "resultado": "agreed",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1146,
-      "link": "https://www.chess.com/game/daily/903467693",
-      "eco": "C50",
-      "pontos": 0.5,
-      "end_time": 1766119912
     }
   ]
 }
