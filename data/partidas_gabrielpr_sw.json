@@ -1,6 +1,19 @@
 {
   "partidas": [
     {
+      "data": "2026-12-22T20:10:00+00:00",
+      "adversario": "dania_prado",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 2029,
+      "link": "https://www.chess.com/game/live/190483828596",
+      "eco": "C43",
+      "pontos": 1.0,
+      "end_time": 1797970200
+    },
+    {
       "data": "2026-12-22T13:02:21+00:00",
       "adversario": "smeagor",
       "cor": "Pretas",

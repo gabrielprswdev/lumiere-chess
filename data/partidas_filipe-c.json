@@ -1,6 +1,19 @@
 {
   "partidas": [
     {
+      "data": "2026-12-22T19:53:44+00:00",
+      "adversario": "Cawin18",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 1178,
+      "link": "https://www.chess.com/game/live/190480897578",
+      "eco": "B44",
+      "pontos": 1.0,
+      "end_time": 1797969224
+    },
+    {
       "data": "2026-12-22T00:09:11+00:00",
       "adversario": "Socrates_230",
       "cor": "Pretas",
