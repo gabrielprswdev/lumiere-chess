@@ -1,6 +1,32 @@
 {
   "partidas": [
     {
+      "data": "2026-12-23T15:32:50+00:00",
+      "adversario": "jmendez85",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "180",
+      "rating": 1218,
+      "link": "https://www.chess.com/game/live/190562588336",
+      "eco": "D02",
+      "pontos": 1.0,
+      "end_time": 1798039970
+    },
+    {
+      "data": "2026-12-23T15:30:33+00:00",
+      "adversario": "Ultimate_mastet_7",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "180",
+      "rating": 1210,
+      "link": "https://www.chess.com/game/live/190562174502",
+      "eco": "B21",
+      "pontos": 1.0,
+      "end_time": 1798039833
+    },
+    {
       "data": "2026-12-23T15:26:20+00:00",
       "adversario": "Gulyus1706",
       "cor": "Pretas",

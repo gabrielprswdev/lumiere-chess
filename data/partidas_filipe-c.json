@@ -1,6 +1,45 @@
 {
   "partidas": [
     {
+      "data": "2026-12-23T21:01:52+00:00",
+      "adversario": "Solgryn007",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 1194,
+      "link": "https://www.chess.com/game/live/190592384172",
+      "eco": "D02",
+      "pontos": 1.0,
+      "end_time": 1798059712
+    },
+    {
+      "data": "2026-12-23T20:06:14+00:00",
+      "adversario": "VKWinter",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": false,
+      "timeControl": "600",
+      "rating": 1186,
+      "link": "https://www.chess.com/game/live/190587499982",
+      "eco": "B36",
+      "pontos": 1.0,
+      "end_time": 1798056374
+    },
+    {
+      "data": "2026-12-23T19:47:31+00:00",
+      "adversario": "VKWinter",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": false,
+      "timeControl": "600",
+      "rating": 1186,
+      "link": "https://www.chess.com/game/live/190586118134",
+      "eco": "C50",
+      "pontos": 1.0,
+      "end_time": 1798055251
+    },
+    {
       "data": "2026-12-23T14:24:33+00:00",
       "adversario": "Xioneiro",
       "cor": "Pretas",
