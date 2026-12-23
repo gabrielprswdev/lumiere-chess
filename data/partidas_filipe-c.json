@@ -1,6 +1,19 @@
 {
   "partidas": [
     {
+      "data": "2026-12-23T14:24:33+00:00",
+      "adversario": "Xioneiro",
+      "cor": "Pretas",
+      "resultado": "resigned",
+      "rated": true,
+      "timeControl": "180",
+      "rating": 681,
+      "link": "https://www.chess.com/game/live/190555874062",
+      "eco": "C45",
+      "pontos": 0.0,
+      "end_time": 1798035873
+    },
+    {
       "data": "2026-12-22T23:57:05+00:00",
       "adversario": "tromB23",
       "cor": "Brancas",

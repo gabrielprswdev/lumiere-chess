@@ -1,6 +1,19 @@
 {
   "partidas": [
     {
+      "data": "2026-12-23T12:28:33+00:00",
+      "adversario": "SoloKrch",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "1/86400",
+      "rating": 1315,
+      "link": "https://www.chess.com/game/daily/1087961378",
+      "eco": "A09",
+      "pontos": 1.0,
+      "end_time": 1798028913
+    },
+    {
       "data": "2026-12-23T01:32:06+00:00",
       "adversario": "Ryyyyyeddd",
       "cor": "Brancas",
