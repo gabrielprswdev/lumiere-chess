@@ -1,6 +1,19 @@
 {
   "partidas": [
     {
+      "data": "2026-12-24T03:19:51+00:00",
+      "adversario": "luis_bagura",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "1/259200",
+      "rating": 669,
+      "link": "https://www.chess.com/game/daily/1084445672",
+      "eco": "C10",
+      "pontos": 1.0,
+      "end_time": 1798082391
+    },
+    {
       "data": "2026-12-23T23:59:21+00:00",
       "adversario": "Akashii-02",
       "cor": "Pretas",
