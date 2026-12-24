@@ -1,6 +1,32 @@
 {
   "partidas": [
     {
+      "data": "2026-12-24T21:41:48+00:00",
+      "adversario": "WilliamWW",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 1218,
+      "link": "https://www.chess.com/game/live/190702366164",
+      "eco": "C41",
+      "pontos": 1.0,
+      "end_time": 1798148508
+    },
+    {
+      "data": "2026-12-24T21:29:55+00:00",
+      "adversario": "jespinozamx",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 1210,
+      "link": "https://www.chess.com/game/live/190700885562",
+      "eco": "C55",
+      "pontos": 1.0,
+      "end_time": 1798147795
+    },
+    {
       "data": "2026-12-24T03:19:51+00:00",
       "adversario": "luis_bagura",
       "cor": "Brancas",
