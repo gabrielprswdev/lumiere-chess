@@ -1,6 +1,71 @@
 {
   "partidas": [
     {
+      "data": "2026-12-27T16:03:58+00:00",
+      "adversario": "rabin1shah",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 2101,
+      "link": "https://www.chess.com/game/live/190982422134",
+      "eco": "C42",
+      "pontos": 1.0,
+      "end_time": 1798387438
+    },
+    {
+      "data": "2026-12-27T15:41:00+00:00",
+      "adversario": "lornaajlibay",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 2092,
+      "link": "https://www.chess.com/game/live/190980144118",
+      "eco": "B70",
+      "pontos": 1.0,
+      "end_time": 1798386060
+    },
+    {
+      "data": "2026-12-27T15:13:22+00:00",
+      "adversario": "VijayYIJC",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 2083,
+      "link": "https://www.chess.com/game/live/190977570006",
+      "eco": "C42",
+      "pontos": 1.0,
+      "end_time": 1798384402
+    },
+    {
+      "data": "2026-12-27T14:33:44+00:00",
+      "adversario": "Red-Saif",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 2073,
+      "link": "https://www.chess.com/game/live/190975165998",
+      "eco": "C50",
+      "pontos": 1.0,
+      "end_time": 1798382024
+    },
+    {
+      "data": "2026-12-27T14:27:32+00:00",
+      "adversario": "jesterjett",
+      "cor": "Brancas",
+      "resultado": "resigned",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 2065,
+      "link": "https://www.chess.com/game/live/190974352598",
+      "eco": "C01",
+      "pontos": 0.0,
+      "end_time": 1798381652
+    },
+    {
       "data": "2026-12-27T13:34:52+00:00",
       "adversario": "Sonarmind",
       "cor": "Pretas",
