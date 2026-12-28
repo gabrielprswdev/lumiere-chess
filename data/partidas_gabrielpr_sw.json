@@ -1,6 +1,19 @@
 {
   "partidas": [
     {
+      "data": "2026-12-28T10:28:49+00:00",
+      "adversario": "Akkil",
+      "cor": "Pretas",
+      "resultado": "timeout",
+      "rated": true,
+      "timeControl": "1/86400",
+      "rating": 1310,
+      "link": "https://www.chess.com/game/daily/1091072952",
+      "eco": "C23",
+      "pontos": 0.0,
+      "end_time": 1798453729
+    },
+    {
       "data": "2026-12-27T16:03:58+00:00",
       "adversario": "rabin1shah",
       "cor": "Brancas",
@@ -109017,97 +109030,6 @@
       "eco": "B41",
       "pontos": 0.0,
       "end_time": 1766883501
-    },
-    {
-      "data": "2025-12-27T16:33:50+00:00",
-      "adversario": "MarkJEJeffers",
-      "cor": "Brancas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1197,
-      "link": "https://www.chess.com/game/daily/903966235",
-      "eco": "C53",
-      "pontos": 1.0,
-      "end_time": 1766853230
-    },
-    {
-      "data": "2025-12-27T14:04:14+00:00",
-      "adversario": "mkdir1100",
-      "cor": "Pretas",
-      "resultado": "resigned",
-      "rated": false,
-      "timeControl": "180",
-      "rating": 1802,
-      "link": "https://www.chess.com/game/live/147241906544",
-      "eco": "D00",
-      "pontos": 0.0,
-      "end_time": 1766844254
-    },
-    {
-      "data": "2025-12-27T14:01:09+00:00",
-      "adversario": "NoobfromNOR",
-      "cor": "Brancas",
-      "resultado": "resigned",
-      "rated": false,
-      "timeControl": "180",
-      "rating": 1802,
-      "link": "https://www.chess.com/game/live/147241893738",
-      "eco": "B50",
-      "pontos": 0.0,
-      "end_time": 1766844069
-    },
-    {
-      "data": "2025-12-27T14:00:48+00:00",
-      "adversario": "martins_caio",
-      "cor": "Pretas",
-      "resultado": "resigned",
-      "rated": false,
-      "timeControl": "180",
-      "rating": 1802,
-      "link": "https://www.chess.com/game/live/147241739408",
-      "eco": "C42",
-      "pontos": 0.0,
-      "end_time": 1766844048
-    },
-    {
-      "data": "2025-12-27T13:43:45+00:00",
-      "adversario": "xxmomoo",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1192,
-      "link": "https://www.chess.com/game/daily/897780185",
-      "eco": "C24",
-      "pontos": 1.0,
-      "end_time": 1766843025
-    },
-    {
-      "data": "2025-12-27T01:12:17+00:00",
-      "adversario": "xGR3GORY",
-      "cor": "Brancas",
-      "resultado": "resigned",
-      "rated": false,
-      "timeControl": "180",
-      "rating": 1802,
-      "link": "https://www.chess.com/game/live/147222185050",
-      "eco": "B28",
-      "pontos": 0.0,
-      "end_time": 1766797937
-    },
-    {
-      "data": "2025-12-27T01:11:06+00:00",
-      "adversario": "Faker217",
-      "cor": "Brancas",
-      "resultado": "resigned",
-      "rated": false,
-      "timeControl": "180",
-      "rating": 1802,
-      "link": "https://www.chess.com/game/live/147222088698",
-      "eco": "C00",
-      "pontos": 0.0,
-      "end_time": 1766797866
     }
   ]
 }
