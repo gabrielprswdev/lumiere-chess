@@ -1,6 +1,45 @@
 {
   "partidas": [
     {
+      "data": "2026-12-29T21:26:38+00:00",
+      "adversario": "giovannisa1",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 1274,
+      "link": "https://www.chess.com/game/live/191229742566",
+      "eco": "C00",
+      "pontos": 1.0,
+      "end_time": 1798579598
+    },
+    {
+      "data": "2026-12-29T21:06:28+00:00",
+      "adversario": "ridman01",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 1266,
+      "link": "https://www.chess.com/game/live/191228258918",
+      "eco": "C50",
+      "pontos": 1.0,
+      "end_time": 1798578388
+    },
+    {
+      "data": "2026-12-29T20:55:32+00:00",
+      "adversario": "saltierthantheocean",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 1258,
+      "link": "https://www.chess.com/game/live/191226349028",
+      "eco": "C55",
+      "pontos": 1.0,
+      "end_time": 1798577732
+    },
+    {
       "data": "2026-12-28T23:58:31+00:00",
       "adversario": "khalidona90",
       "cor": "Brancas",
