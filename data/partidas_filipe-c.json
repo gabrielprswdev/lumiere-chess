@@ -1,6 +1,32 @@
 {
   "partidas": [
     {
+      "data": "2026-12-30T17:46:46+00:00",
+      "adversario": "heydar1404",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": false,
+      "timeControl": "600",
+      "rating": 1290,
+      "link": "https://www.chess.com/game/live/191319435780",
+      "eco": "C40",
+      "pontos": 1.0,
+      "end_time": 1798652806
+    },
+    {
+      "data": "2026-12-30T17:38:13+00:00",
+      "adversario": "Santos_Rafa",
+      "cor": "Pretas",
+      "resultado": "resigned",
+      "rated": false,
+      "timeControl": "600",
+      "rating": 1290,
+      "link": "https://www.chess.com/game/live/191318643362",
+      "eco": "A45",
+      "pontos": 0.0,
+      "end_time": 1798652293
+    },
+    {
       "data": "2026-12-30T00:07:22+00:00",
       "adversario": "LuanBiscaia",
       "cor": "Brancas",
