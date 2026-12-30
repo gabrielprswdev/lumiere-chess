@@ -1,6 +1,32 @@
 {
   "partidas": [
     {
+      "data": "2026-12-29T22:04:35+00:00",
+      "adversario": "Lady-Pru",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 2130,
+      "link": "https://www.chess.com/game/live/191232424576",
+      "eco": "B43",
+      "pontos": 1.0,
+      "end_time": 1798581875
+    },
+    {
+      "data": "2026-12-29T21:49:04+00:00",
+      "adversario": "davidsingh13042000",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 2121,
+      "link": "https://www.chess.com/game/live/191231556154",
+      "eco": "C47",
+      "pontos": 1.0,
+      "end_time": 1798580944
+    },
+    {
       "data": "2026-12-29T21:38:09+00:00",
       "adversario": "igogo7",
       "cor": "Brancas",
@@ -108913,71 +108939,6 @@
       "eco": "C50",
       "pontos": 1.0,
       "end_time": 1767053641
-    },
-    {
-      "data": "2025-12-29T20:19:41+00:00",
-      "adversario": "federico_rozzo",
-      "cor": "Brancas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1208,
-      "link": "https://www.chess.com/game/daily/908509849",
-      "eco": "C53",
-      "pontos": 1.0,
-      "end_time": 1767039581
-    },
-    {
-      "data": "2025-12-29T16:00:51+00:00",
-      "adversario": "SAUronlein",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": false,
-      "timeControl": "180",
-      "rating": 1814,
-      "link": "https://www.chess.com/game/live/147329374578",
-      "eco": "D32",
-      "pontos": 1.0,
-      "end_time": 1767024051
-    },
-    {
-      "data": "2025-12-29T14:03:41+00:00",
-      "adversario": "Tigreds3",
-      "cor": "Brancas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1206,
-      "link": "https://www.chess.com/game/daily/904171267",
-      "eco": "C50",
-      "pontos": 1.0,
-      "end_time": 1767017021
-    },
-    {
-      "data": "2025-12-29T13:01:21+00:00",
-      "adversario": "Ashu_Seven",
-      "cor": "Brancas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1202,
-      "link": "https://www.chess.com/game/daily/903967505",
-      "eco": "C41",
-      "pontos": 1.0,
-      "end_time": 1767013281
-    },
-    {
-      "data": "2025-12-29T11:25:21+00:00",
-      "adversario": "chess_myass",
-      "cor": "Pretas",
-      "resultado": "win",
-      "rated": true,
-      "timeControl": "1/604800",
-      "rating": 1197,
-      "link": "https://www.chess.com/game/daily/903934809",
-      "eco": "C42",
-      "pontos": 1.0,
-      "end_time": 1767007521
     }
   ]
 }
