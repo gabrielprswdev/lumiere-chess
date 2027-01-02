@@ -1,6 +1,110 @@
 {
   "partidas": [
     {
+      "data": "2027-01-02T14:14:46+00:00",
+      "adversario": "zedannn",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 1233,
+      "link": "https://www.chess.com/game/live/191628187746",
+      "eco": "B01",
+      "pontos": 1.0,
+      "end_time": 1798899286
+    },
+    {
+      "data": "2027-01-02T14:09:38+00:00",
+      "adversario": "RV1822",
+      "cor": "Pretas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 1225,
+      "link": "https://www.chess.com/game/live/191627073130",
+      "eco": "C25",
+      "pontos": 1.0,
+      "end_time": 1798898978
+    },
+    {
+      "data": "2027-01-02T13:57:45+00:00",
+      "adversario": "AlreadyLosee",
+      "cor": "Brancas",
+      "resultado": "checkmated",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 1217,
+      "link": "https://www.chess.com/game/live/191626846612",
+      "eco": "B01",
+      "pontos": 0.0,
+      "end_time": 1798898265
+    },
+    {
+      "data": "2027-01-02T13:55:21+00:00",
+      "adversario": "biqcam2x",
+      "cor": "Pretas",
+      "resultado": "resigned",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 1225,
+      "link": "https://www.chess.com/game/live/191625765426",
+      "eco": "C45",
+      "pontos": 0.0,
+      "end_time": 1798898121
+    },
+    {
+      "data": "2027-01-02T13:43:47+00:00",
+      "adversario": "JojoB87",
+      "cor": "Brancas",
+      "resultado": "checkmated",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 1233,
+      "link": "https://www.chess.com/game/live/191624717268",
+      "eco": "C24",
+      "pontos": 0.0,
+      "end_time": 1798897427
+    },
+    {
+      "data": "2027-01-02T13:32:23+00:00",
+      "adversario": "ABK_Easy",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 1241,
+      "link": "https://www.chess.com/game/live/191623213246",
+      "eco": "C23",
+      "pontos": 1.0,
+      "end_time": 1798896743
+    },
+    {
+      "data": "2027-01-02T13:15:58+00:00",
+      "adversario": "Mysterio23",
+      "cor": "Brancas",
+      "resultado": "win",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 1233,
+      "link": "https://www.chess.com/game/live/191622453018",
+      "eco": "C24",
+      "pontos": 1.0,
+      "end_time": 1798895758
+    },
+    {
+      "data": "2027-01-02T13:07:39+00:00",
+      "adversario": "Peng54",
+      "cor": "Pretas",
+      "resultado": "resigned",
+      "rated": true,
+      "timeControl": "600",
+      "rating": 1225,
+      "link": "https://www.chess.com/game/live/191621436606",
+      "eco": "C75",
+      "pontos": 0.0,
+      "end_time": 1798895259
+    },
+    {
       "data": "2026-12-31T18:04:50+00:00",
       "adversario": "barakaaaaa8",
       "cor": "Pretas",
@@ -49711,19 +49815,6 @@
       "eco": "A40",
       "pontos": 1.0,
       "end_time": 1767321236
-    },
-    {
-      "data": "2026-01-01T01:19:47+00:00",
-      "adversario": "dlkgjsaerijoawij",
-      "cor": "Brancas",
-      "resultado": "insufficient",
-      "rated": true,
-      "timeControl": "600",
-      "rating": 572,
-      "link": "https://www.chess.com/game/live/147431922556",
-      "eco": "D00",
-      "pontos": 0.5,
-      "end_time": 1767230387
     }
   ]
 }
